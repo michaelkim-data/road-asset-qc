@@ -1,0 +1,305 @@
+segment_id,road_section_id,check,severity,detail,exclude_from_report
+114 : 1 : 014.000,114,Missing roughness on sealed road,High,"NAASRA -99, IRI -99.0 (-99 = no value)",True
+13C : 3 : 101.000,13C,Missing roughness on sealed road,High,"NAASRA -99, IRI -99.0 (-99 = no value)",True
+14A : 3 : 028.000,14A,Missing roughness on sealed road,High,"NAASRA -99, IRI -99.0 (-99 = no value)",True
+14A : 3 : 029.000,14A,Missing roughness on sealed road,High,"NAASRA -99, IRI -99.0 (-99 = no value)",True
+176 : 3 : 001.000,176,Missing roughness on sealed road,High,"NAASRA -99, IRI -99.0 (-99 = no value)",True
+19A : 1 : 047.000,19A,Missing roughness on sealed road,High,"NAASRA -99, IRI -99.0 (-99 = no value)",True
+2015 : 1 : 011.000,2015,Missing roughness on sealed road,High,"NAASRA -99, IRI -99.0 (-99 = no value)",True
+22B : 3 : 069.000,22B,Missing roughness on sealed road,High,"NAASRA -99, IRI -99.0 (-99 = no value)",True
+27C : 1 : 014.000,27C,Missing roughness on sealed road,High,"NAASRA 58, IRI -99.0 (-99 = no value)",True
+305 : 1 : 031.000,305,Missing roughness on sealed road,High,"NAASRA -99, IRI -99.0 (-99 = no value)",True
+314 : 1 : 021.000,314,Missing roughness on sealed road,High,"NAASRA -99, IRI 1.88 (-99 = no value)",True
+416 : 1 : 058.000,416,Missing roughness on sealed road,High,"NAASRA -99, IRI -99.0 (-99 = no value)",True
+41F : 3 : 031.000,41F,Missing roughness on sealed road,High,"NAASRA -99, IRI -99.0 (-99 = no value)",True
+450 : 3 : 010.000,450,Missing roughness on sealed road,High,"NAASRA -99, IRI -99.0 (-99 = no value)",True
+531 : 1 : 003.000,531,Missing roughness on sealed road,High,"NAASRA -99, IRI -99.0 (-99 = no value)",True
+548 : 1 : 036.000,548,Missing roughness on sealed road,High,"NAASRA 83, IRI -99.0 (-99 = no value)",True
+5732 : 1 : 097.000,5732,Missing roughness on sealed road,High,"NAASRA -99, IRI -99.0 (-99 = no value)",True
+669 : 1 : 000.000,669,Missing roughness on sealed road,High,"NAASRA -99, IRI -99.0 (-99 = no value)",True
+669 : 1 : 001.000,669,Missing roughness on sealed road,High,"NAASRA -99, IRI -99.0 (-99 = no value)",True
+669 : 1 : 002.000,669,Missing roughness on sealed road,High,"NAASRA -99, IRI -99.0 (-99 = no value)",True
+669 : 1 : 003.000,669,Missing roughness on sealed road,High,"NAASRA -99, IRI -99.0 (-99 = no value)",True
+669 : 1 : 004.000,669,Missing roughness on sealed road,High,"NAASRA -99, IRI -99.0 (-99 = no value)",True
+715 : 1 : 089.000,715,Missing roughness on sealed road,High,"NAASRA -99, IRI -99.0 (-99 = no value)",True
+84A : 1 : 041.000,84A,Missing roughness on sealed road,High,"NAASRA -99, IRI -99.0 (-99 = no value)",True
+93A : 3 : 209.000,93A,Missing roughness on sealed road,High,"NAASRA -99, IRI -99.0 (-99 = no value)",True
+J41 : 3 : 004.000,J41,Missing roughness on sealed road,High,"NAASRA -99, IRI -99.0 (-99 = no value)",True
+U31 : 1 : 003.000,U31,Missing roughness on sealed road,High,"NAASRA -99, IRI -99.0 (-99 = no value)",True
+U34 : 1 : 000.000,U34,Missing roughness on sealed road,High,"NAASRA -99, IRI -99.0 (-99 = no value)",True
+27C : 1 : 014.000,27C,Only one roughness measure missing,Medium,"NAASRA 58, IRI -99.0",True
+314 : 1 : 021.000,314,Only one roughness measure missing,Medium,"NAASRA -99, IRI 1.88",True
+548 : 1 : 036.000,548,Only one roughness measure missing,Medium,"NAASRA 83, IRI -99.0",True
+114 : 1 : 014.000,114,Class recorded as 'No data',Medium,No condition class,True
+13C : 3 : 101.000,13C,Class recorded as 'No data',Medium,No condition class,True
+14A : 3 : 028.000,14A,Class recorded as 'No data',Medium,No condition class,True
+14A : 3 : 029.000,14A,Class recorded as 'No data',Medium,No condition class,True
+176 : 3 : 001.000,176,Class recorded as 'No data',Medium,No condition class,True
+19A : 1 : 047.000,19A,Class recorded as 'No data',Medium,No condition class,True
+2015 : 1 : 011.000,2015,Class recorded as 'No data',Medium,No condition class,True
+22B : 3 : 069.000,22B,Class recorded as 'No data',Medium,No condition class,True
+305 : 1 : 031.000,305,Class recorded as 'No data',Medium,No condition class,True
+314 : 1 : 021.000,314,Class recorded as 'No data',Medium,No condition class,True
+416 : 1 : 058.000,416,Class recorded as 'No data',Medium,No condition class,True
+41F : 3 : 031.000,41F,Class recorded as 'No data',Medium,No condition class,True
+450 : 3 : 010.000,450,Class recorded as 'No data',Medium,No condition class,True
+531 : 1 : 003.000,531,Class recorded as 'No data',Medium,No condition class,True
+5732 : 1 : 097.000,5732,Class recorded as 'No data',Medium,No condition class,True
+669 : 1 : 000.000,669,Class recorded as 'No data',Medium,No condition class,True
+669 : 1 : 001.000,669,Class recorded as 'No data',Medium,No condition class,True
+669 : 1 : 002.000,669,Class recorded as 'No data',Medium,No condition class,True
+669 : 1 : 003.000,669,Class recorded as 'No data',Medium,No condition class,True
+669 : 1 : 004.000,669,Class recorded as 'No data',Medium,No condition class,True
+715 : 1 : 089.000,715,Class recorded as 'No data',Medium,No condition class,True
+84A : 1 : 041.000,84A,Class recorded as 'No data',Medium,No condition class,True
+93A : 3 : 209.000,93A,Class recorded as 'No data',Medium,No condition class,True
+J41 : 3 : 004.000,J41,Class recorded as 'No data',Medium,No condition class,True
+U31 : 1 : 003.000,U31,Class recorded as 'No data',Medium,No condition class,True
+U34 : 1 : 000.000,U34,Class recorded as 'No data',Medium,No condition class,True
+114 : 1 : 014.000,114,Placeholder survey date,Medium,Survey date 1/01/1900,False
+13C : 3 : 101.000,13C,Placeholder survey date,Medium,Survey date 1/01/1900,False
+14A : 3 : 028.000,14A,Placeholder survey date,Medium,Survey date 1/01/1900,False
+14A : 3 : 029.000,14A,Placeholder survey date,Medium,Survey date 1/01/1900,False
+176 : 3 : 001.000,176,Placeholder survey date,Medium,Survey date 1/01/1900,False
+19A : 1 : 047.000,19A,Placeholder survey date,Medium,Survey date 1/01/1900,False
+2015 : 1 : 011.000,2015,Placeholder survey date,Medium,Survey date 1/01/1900,False
+22B : 3 : 069.000,22B,Placeholder survey date,Medium,Survey date 1/01/1900,False
+305 : 1 : 031.000,305,Placeholder survey date,Medium,Survey date 1/01/1900,False
+314 : 1 : 021.000,314,Placeholder survey date,Medium,Survey date 1/01/1900,False
+416 : 1 : 058.000,416,Placeholder survey date,Medium,Survey date 1/01/1900,False
+41F : 3 : 031.000,41F,Placeholder survey date,Medium,Survey date 1/01/1900,False
+450 : 3 : 010.000,450,Placeholder survey date,Medium,Survey date 1/01/1900,False
+531 : 1 : 003.000,531,Placeholder survey date,Medium,Survey date 1/01/1900,False
+5732 : 1 : 097.000,5732,Placeholder survey date,Medium,Survey date 1/01/1900,False
+644 : 1 : 000.000,644,Placeholder survey date,Medium,Survey date 1/01/1900,False
+669 : 1 : 000.000,669,Placeholder survey date,Medium,Survey date 1/01/1900,False
+669 : 1 : 001.000,669,Placeholder survey date,Medium,Survey date 1/01/1900,False
+669 : 1 : 002.000,669,Placeholder survey date,Medium,Survey date 1/01/1900,False
+669 : 1 : 003.000,669,Placeholder survey date,Medium,Survey date 1/01/1900,False
+669 : 1 : 004.000,669,Placeholder survey date,Medium,Survey date 1/01/1900,False
+715 : 1 : 089.000,715,Placeholder survey date,Medium,Survey date 1/01/1900,False
+7708 : 1 : 169.000,7708,Placeholder survey date,Medium,Survey date 1/01/1900,False
+84A : 1 : 041.000,84A,Placeholder survey date,Medium,Survey date 1/01/1900,False
+93A : 3 : 209.000,93A,Placeholder survey date,Medium,Survey date 1/01/1900,False
+J41 : 3 : 004.000,J41,Placeholder survey date,Medium,Survey date 1/01/1900,False
+U31 : 1 : 003.000,U31,Placeholder survey date,Medium,Survey date 1/01/1900,False
+U34 : 1 : 000.000,U34,Placeholder survey date,Medium,Survey date 1/01/1900,False
+10G : 3 : 156.000,10G,Survey older than 3 years,Low,Surveyed 19/05/2021,False
+1204 : 1 : 014.000,1204,Survey older than 3 years,Low,Surveyed 20/04/2020,False
+166 : 1 : 060.000,166,Survey older than 3 years,Low,Surveyed 4/04/2020,False
+312 : 1 : 015.000,312,Survey older than 3 years,Low,Surveyed 16/02/2021,False
+3402 : 1 : 043.000,3402,Survey older than 3 years,Low,Surveyed 2/02/2021,False
+4302 : 1 : 081.000,4302,Survey older than 3 years,Low,Surveyed 30/10/2019,False
+439 : 1 : 042.000,439,Survey older than 3 years,Low,Surveyed 15/03/2021,False
+4807 : 1 : 028.000,4807,Survey older than 3 years,Low,Surveyed 3/04/2020,False
+5807 : 1 : 112.000,5807,Survey older than 3 years,Low,Surveyed 24/09/2020,False
+7001 : 1 : 117.000,7001,Survey older than 3 years,Low,Surveyed 5/12/2020,False
+7101 : 1 : 085.000,7101,Survey older than 3 years,Low,Surveyed 6/10/2020,False
+8202 : 1 : 023.000,8202,Survey older than 3 years,Low,Surveyed 13/10/2020,False
+109 : 3 : 000.000,109,NAASRA and IRI disagree,Medium,NAASRA 72 vs about 93 from IRI 3.57,True
+10B : 1 : 013.000,10B,NAASRA and IRI disagree,Medium,NAASRA 68 vs about 93 from IRI 3.56,True
+10B : 1 : 015.000,10B,NAASRA and IRI disagree,Medium,NAASRA 100 vs about 55 from IRI 2.12,True
+10B : 1 : 018.000,10B,NAASRA and IRI disagree,Medium,NAASRA 138 vs about 87 from IRI 3.35,True
+10B : 1 : 027.000,10B,NAASRA and IRI disagree,Medium,NAASRA 56 vs about 81 from IRI 3.11,True
+10B : 1 : 062.000,10B,NAASRA and IRI disagree,Medium,NAASRA 50 vs about 87 from IRI 3.35,True
+10C : 1 : 080.000,10C,NAASRA and IRI disagree,Medium,NAASRA 96 vs about 124 from IRI 4.72,True
+10D : 1 : 136.000,10D,NAASRA and IRI disagree,Medium,NAASRA 77 vs about 54 from IRI 2.07,True
+10E : 1 : 021.000,10E,NAASRA and IRI disagree,Medium,NAASRA 67 vs about 90 from IRI 3.44,True
+10E : 1 : 023.000,10E,NAASRA and IRI disagree,Medium,NAASRA 89 vs about 112 from IRI 4.26,True
+10E : 1 : 030.000,10E,NAASRA and IRI disagree,Medium,NAASRA 69 vs about 47 from IRI 1.84,True
+10E : 1 : 041.000,10E,NAASRA and IRI disagree,Medium,NAASRA 73 vs about 49 from IRI 1.88,True
+10E : 1 : 054.000,10E,NAASRA and IRI disagree,Medium,NAASRA 48 vs about 78 from IRI 2.98,True
+10E : 1 : 086.000,10E,NAASRA and IRI disagree,Medium,NAASRA 76 vs about 101 from IRI 3.86,True
+10E : 1 : 104.000,10E,NAASRA and IRI disagree,Medium,NAASRA 42 vs about 65 from IRI 2.51,True
+10E : 1 : 113.000,10E,NAASRA and IRI disagree,Medium,NAASRA 66 vs about 89 from IRI 3.4,True
+10F : 1 : 056.000,10F,NAASRA and IRI disagree,Medium,NAASRA 75 vs about 98 from IRI 3.75,True
+10F : 1 : 063.000,10F,NAASRA and IRI disagree,Medium,NAASRA 90 vs about 121 from IRI 4.62,True
+10K : 1 : 112.000,10K,NAASRA and IRI disagree,Medium,NAASRA 64 vs about 85 from IRI 3.26,True
+10L : 1 : 000.000,10L,NAASRA and IRI disagree,Medium,NAASRA 65 vs about 94 from IRI 3.59,True
+110 : 1 : 004.000,110,NAASRA and IRI disagree,Medium,NAASRA 34 vs about 55 from IRI 2.14,True
+126 : 1 : 005.000,126,NAASRA and IRI disagree,Medium,NAASRA 61 vs about 40 from IRI 1.57,True
+126 : 1 : 019.000,126,NAASRA and IRI disagree,Medium,NAASRA 236 vs about 145 from IRI 5.51,True
+130 : 1 : 007.000,130,NAASRA and IRI disagree,Medium,NAASRA 52 vs about 73 from IRI 2.81,True
+133 : 1 : 000.000,133,NAASRA and IRI disagree,Medium,NAASRA 90 vs about 118 from IRI 4.49,True
+133 : 1 : 007.000,133,NAASRA and IRI disagree,Medium,NAASRA 116 vs about 95 from IRI 3.62,True
+133 : 1 : 027.000,133,NAASRA and IRI disagree,Medium,NAASRA 46 vs about 78 from IRI 3.01,True
+136 : 1 : 010.000,136,NAASRA and IRI disagree,Medium,NAASRA 182 vs about 108 from IRI 4.13,True
+152 : 1 : 002.000,152,NAASRA and IRI disagree,Medium,NAASRA 47 vs about 71 from IRI 2.73,True
+162 : 1 : 000.000,162,NAASRA and IRI disagree,Medium,NAASRA 77 vs about 50 from IRI 1.92,True
+16A : 1 : 039.000,16A,NAASRA and IRI disagree,Medium,NAASRA 49 vs about 71 from IRI 2.73,True
+16A : 1 : 096.000,16A,NAASRA and IRI disagree,Medium,NAASRA 59 vs about 94 from IRI 3.61,True
+16B : 1 : 008.000,16B,NAASRA and IRI disagree,Medium,NAASRA 56 vs about 94 from IRI 3.6,True
+16B : 1 : 012.000,16B,NAASRA and IRI disagree,Medium,NAASRA 64 vs about 87 from IRI 3.35,True
+16B : 1 : 021.000,16B,NAASRA and IRI disagree,Medium,NAASRA 52 vs about 74 from IRI 2.86,True
+16B : 1 : 032.000,16B,NAASRA and IRI disagree,Medium,NAASRA 56 vs about 80 from IRI 3.06,True
+16B : 1 : 034.000,16B,NAASRA and IRI disagree,Medium,NAASRA 60 vs about 87 from IRI 3.33,True
+16B : 1 : 044.000,16B,NAASRA and IRI disagree,Medium,NAASRA 62 vs about 89 from IRI 3.4,True
+16B : 1 : 050.000,16B,NAASRA and IRI disagree,Medium,NAASRA 50 vs about 85 from IRI 3.26,True
+16B : 1 : 055.000,16B,NAASRA and IRI disagree,Medium,NAASRA 73 vs about 95 from IRI 3.62,True
+16B : 1 : 069.000,16B,NAASRA and IRI disagree,Medium,NAASRA 107 vs about 86 from IRI 3.29,True
+16B : 1 : 073.000,16B,NAASRA and IRI disagree,Medium,NAASRA 66 vs about 87 from IRI 3.33,True
+16B : 1 : 074.000,16B,NAASRA and IRI disagree,Medium,NAASRA 88 vs about 117 from IRI 4.45,True
+16B : 1 : 131.000,16B,NAASRA and IRI disagree,Medium,NAASRA 72 vs about 47 from IRI 1.82,True
+16B : 1 : 133.000,16B,NAASRA and IRI disagree,Medium,NAASRA 57 vs about 88 from IRI 3.37,True
+16B : 1 : 136.000,16B,NAASRA and IRI disagree,Medium,NAASRA 84 vs about 112 from IRI 4.29,True
+16B : 1 : 137.000,16B,NAASRA and IRI disagree,Medium,NAASRA 112 vs about 82 from IRI 3.13,True
+16B : 1 : 138.000,16B,NAASRA and IRI disagree,Medium,NAASRA 62 vs about 98 from IRI 3.76,True
+16D : 1 : 123.000,16D,NAASRA and IRI disagree,Medium,NAASRA 72 vs about 45 from IRI 1.76,True
+1703 : 1 : 009.000,1703,NAASRA and IRI disagree,Medium,NAASRA 137 vs about 181 from IRI 6.87,True
+17B : 1 : 018.000,17B,NAASRA and IRI disagree,Medium,NAASRA 94 vs about 56 from IRI 2.16,True
+17B : 1 : 119.000,17B,NAASRA and IRI disagree,Medium,NAASRA 64 vs about 90 from IRI 3.46,True
+1806 : 1 : 006.000,1806,NAASRA and IRI disagree,Medium,NAASRA 62 vs about 89 from IRI 3.41,True
+185 : 1 : 019.000,185,NAASRA and IRI disagree,Medium,NAASRA 117 vs about 91 from IRI 3.5,True
+18B : 1 : 007.000,18B,NAASRA and IRI disagree,Medium,NAASRA 87 vs about 54 from IRI 2.07,True
+18B : 1 : 024.000,18B,NAASRA and IRI disagree,Medium,NAASRA 97 vs about 55 from IRI 2.11,True
+18B : 1 : 052.000,18B,NAASRA and IRI disagree,Medium,NAASRA 71 vs about 35 from IRI 1.38,True
+18B : 1 : 058.000,18B,NAASRA and IRI disagree,Medium,NAASRA 37 vs about 58 from IRI 2.25,True
+18C : 1 : 001.000,18C,NAASRA and IRI disagree,Medium,NAASRA 116 vs about 87 from IRI 3.35,True
+18C : 1 : 081.000,18C,NAASRA and IRI disagree,Medium,NAASRA 81 vs about 59 from IRI 2.28,True
+198 : 1 : 010.000,198,NAASRA and IRI disagree,Medium,NAASRA 130 vs about 109 from IRI 4.17,True
+198 : 1 : 011.000,198,NAASRA and IRI disagree,Medium,NAASRA 93 vs about 174 from IRI 6.61,True
+207 : 1 : 010.000,207,NAASRA and IRI disagree,Medium,NAASRA 60 vs about 96 from IRI 3.66,True
+20A : 1 : 060.000,20A,NAASRA and IRI disagree,Medium,NAASRA 61 vs about 82 from IRI 3.13,True
+2141 : 1 : 020.000,2141,NAASRA and IRI disagree,Medium,NAASRA 118 vs about 85 from IRI 3.27,True
+22A : 1 : 117.000,22A,NAASRA and IRI disagree,Medium,NAASRA 107 vs about 85 from IRI 3.27,True
+2301 : 1 : 000.000,2301,NAASRA and IRI disagree,Medium,NAASRA 79 vs about 110 from IRI 4.2,True
+232 : 1 : 099.000,232,NAASRA and IRI disagree,Medium,NAASRA 41 vs about 114 from IRI 4.36,True
+24A : 1 : 039.000,24A,NAASRA and IRI disagree,Medium,NAASRA 108 vs about 144 from IRI 5.47,True
+327 : 1 : 035.000,327,NAASRA and IRI disagree,Medium,NAASRA 148 vs about 188 from IRI 7.13,True
+3401 : 1 : 007.000,3401,NAASRA and IRI disagree,Medium,NAASRA 186 vs about 125 from IRI 4.75,True
+3403 : 1 : 017.000,3403,NAASRA and IRI disagree,Medium,NAASRA 138 vs about 112 from IRI 4.28,True
+3403 : 1 : 022.000,3403,NAASRA and IRI disagree,Medium,NAASRA 139 vs about 111 from IRI 4.24,True
+405 : 1 : 022.000,405,NAASRA and IRI disagree,Medium,NAASRA 191 vs about 166 from IRI 6.32,True
+4144 : 1 : 037.000,4144,NAASRA and IRI disagree,Medium,NAASRA 81 vs about 54 from IRI 2.08,True
+41B : 1 : 100.000,41B,NAASRA and IRI disagree,Medium,NAASRA 65 vs about 104 from IRI 3.99,True
+41E : 1 : 028.000,41E,NAASRA and IRI disagree,Medium,NAASRA 101 vs about 80 from IRI 3.06,True
+41E : 1 : 100.000,41E,NAASRA and IRI disagree,Medium,NAASRA 92 vs about 70 from IRI 2.69,True
+4201 : 1 : 010.000,4201,NAASRA and IRI disagree,Medium,NAASRA 149 vs about 119 from IRI 4.55,True
+4201 : 1 : 016.000,4201,NAASRA and IRI disagree,Medium,NAASRA 154 vs about 126 from IRI 4.82,True
+4201 : 1 : 018.000,4201,NAASRA and IRI disagree,Medium,NAASRA 102 vs about 70 from IRI 2.7,True
+4201 : 1 : 022.000,4201,NAASRA and IRI disagree,Medium,NAASRA 186 vs about 159 from IRI 6.06,True
+4201 : 1 : 023.000,4201,NAASRA and IRI disagree,Medium,NAASRA 168 vs about 242 from IRI 9.18,True
+4201 : 1 : 025.000,4201,NAASRA and IRI disagree,Medium,NAASRA 155 vs about 127 from IRI 4.84,True
+4206 : 1 : 023.000,4206,NAASRA and IRI disagree,Medium,NAASRA 236 vs about 81 from IRI 3.11,True
+428 : 1 : 049.000,428,NAASRA and IRI disagree,Medium,NAASRA 109 vs about 134 from IRI 5.12,True
+435 : 1 : 014.000,435,NAASRA and IRI disagree,Medium,NAASRA 49 vs about 81 from IRI 3.1,True
+443 : 1 : 017.000,443,NAASRA and IRI disagree,Medium,NAASRA 152 vs about 128 from IRI 4.87,True
+443 : 1 : 019.000,443,NAASRA and IRI disagree,Medium,NAASRA 306 vs about 185 from IRI 7.05,True
+443 : 1 : 023.000,443,NAASRA and IRI disagree,Medium,NAASRA 102 vs about 53 from IRI 2.04,True
+443 : 1 : 029.000,443,NAASRA and IRI disagree,Medium,NAASRA 195 vs about 46 from IRI 1.79,True
+443 : 1 : 088.000,443,NAASRA and IRI disagree,Medium,NAASRA 125 vs about 53 from IRI 2.03,True
+454 : 1 : 127.000,454,NAASRA and IRI disagree,Medium,NAASRA 138 vs about 91 from IRI 3.48,True
+454 : 1 : 129.000,454,NAASRA and IRI disagree,Medium,NAASRA 104 vs about 134 from IRI 5.09,True
+454 : 1 : 135.000,454,NAASRA and IRI disagree,Medium,NAASRA 130 vs about 104 from IRI 3.97,True
+4608 : 1 : 012.000,4608,NAASRA and IRI disagree,Medium,NAASRA 61 vs about 85 from IRI 3.25,True
+462 : 1 : 003.000,462,NAASRA and IRI disagree,Medium,NAASRA 140 vs about 120 from IRI 4.56,True
+462 : 1 : 011.000,462,NAASRA and IRI disagree,Medium,NAASRA 152 vs about 123 from IRI 4.69,True
+462 : 1 : 024.000,462,NAASRA and IRI disagree,Medium,NAASRA 124 vs about 164 from IRI 6.24,True
+469 : 1 : 017.000,469,NAASRA and IRI disagree,Medium,NAASRA 103 vs about 81 from IRI 3.11,True
+4702 : 1 : 009.000,4702,NAASRA and IRI disagree,Medium,NAASRA 135 vs about 185 from IRI 7.04,True
+4702 : 1 : 048.000,4702,NAASRA and IRI disagree,Medium,NAASRA 97 vs about 124 from IRI 4.73,True
+471 : 1 : 034.000,471,NAASRA and IRI disagree,Medium,NAASRA 105 vs about 83 from IRI 3.2,True
+471 : 1 : 040.000,471,NAASRA and IRI disagree,Medium,NAASRA 69 vs about 114 from IRI 4.34,True
+471 : 1 : 056.000,471,NAASRA and IRI disagree,Medium,NAASRA 99 vs about 74 from IRI 2.86,True
+471 : 1 : 066.000,471,NAASRA and IRI disagree,Medium,NAASRA 81 vs about 120 from IRI 4.57,True
+471 : 1 : 067.000,471,NAASRA and IRI disagree,Medium,NAASRA 123 vs about 99 from IRI 3.8,True
+471 : 1 : 077.000,471,NAASRA and IRI disagree,Medium,NAASRA 124 vs about 101 from IRI 3.85,True
+475 : 1 : 030.000,475,NAASRA and IRI disagree,Medium,NAASRA 153 vs about 83 from IRI 3.2,True
+475 : 1 : 041.000,475,NAASRA and IRI disagree,Medium,NAASRA 165 vs about 114 from IRI 4.35,True
+476 : 1 : 005.000,476,NAASRA and IRI disagree,Medium,NAASRA 79 vs about 55 from IRI 2.13,True
+477 : 1 : 018.000,477,NAASRA and IRI disagree,Medium,NAASRA 174 vs about 143 from IRI 5.45,True
+478 : 1 : 068.000,478,NAASRA and IRI disagree,Medium,NAASRA 114 vs about 189 from IRI 7.18,True
+4808 : 1 : 010.000,4808,NAASRA and IRI disagree,Medium,NAASRA 122 vs about 156 from IRI 5.93,True
+4808 : 1 : 011.000,4808,NAASRA and IRI disagree,Medium,NAASRA 135 vs about 158 from IRI 6.0,True
+489 : 3 : 000.000,489,NAASRA and IRI disagree,Medium,NAASRA 42 vs about 72 from IRI 2.78,True
+491 : 1 : 077.000,491,NAASRA and IRI disagree,Medium,NAASRA 122 vs about 212 from IRI 8.04,True
+492 : 1 : 029.000,492,NAASRA and IRI disagree,Medium,NAASRA 43 vs about 71 from IRI 2.73,True
+494 : 1 : 014.000,494,NAASRA and IRI disagree,Medium,NAASRA 63 vs about 85 from IRI 3.24,True
+4962 : 1 : 006.000,4962,NAASRA and IRI disagree,Medium,NAASRA 78 vs about 102 from IRI 3.89,True
+5101 : 1 : 009.000,5101,NAASRA and IRI disagree,Medium,NAASRA 179 vs about 304 from IRI 11.54,True
+5101 : 1 : 048.000,5101,NAASRA and IRI disagree,Medium,NAASRA 114 vs about 136 from IRI 5.19,True
+5101 : 1 : 059.000,5101,NAASRA and IRI disagree,Medium,NAASRA 139 vs about 87 from IRI 3.35,True
+5122 : 1 : 012.000,5122,NAASRA and IRI disagree,Medium,NAASRA 212 vs about 234 from IRI 8.87,True
+5122 : 1 : 017.000,5122,NAASRA and IRI disagree,Medium,NAASRA 176 vs about 100 from IRI 3.82,True
+5122 : 1 : 039.000,5122,NAASRA and IRI disagree,Medium,NAASRA 173 vs about 147 from IRI 5.58,True
+5126 : 1 : 023.000,5126,NAASRA and IRI disagree,Medium,NAASRA 34 vs about 79 from IRI 3.02,True
+5127 : 1 : 026.000,5127,NAASRA and IRI disagree,Medium,NAASRA 130 vs about 71 from IRI 2.74,True
+536 : 1 : 038.000,536,NAASRA and IRI disagree,Medium,NAASRA 115 vs about 153 from IRI 5.83,True
+5472 : 1 : 011.000,5472,NAASRA and IRI disagree,Medium,NAASRA 154 vs about 184 from IRI 7.0,True
+5472 : 1 : 035.000,5472,NAASRA and IRI disagree,Medium,NAASRA 95 vs about 181 from IRI 6.88,True
+552 : 1 : 051.000,552,NAASRA and IRI disagree,Medium,NAASRA 102 vs about 44 from IRI 1.71,True
+5701 : 1 : 044.000,5701,NAASRA and IRI disagree,Medium,NAASRA 125 vs about 90 from IRI 3.46,True
+5701 : 1 : 194.000,5701,NAASRA and IRI disagree,Medium,NAASRA 146 vs about 74 from IRI 2.86,True
+5732 : 1 : 000.000,5732,NAASRA and IRI disagree,Medium,NAASRA 109 vs about 133 from IRI 5.07,True
+5732 : 1 : 071.000,5732,NAASRA and IRI disagree,Medium,NAASRA 106 vs about 66 from IRI 2.54,True
+5732 : 1 : 078.000,5732,NAASRA and IRI disagree,Medium,NAASRA 112 vs about 74 from IRI 2.85,True
+5803 : 1 : 144.000,5803,NAASRA and IRI disagree,Medium,NAASRA 114 vs about 138 from IRI 5.25,True
+649 : 1 : 002.000,649,NAASRA and IRI disagree,Medium,NAASRA 60 vs about 89 from IRI 3.4,True
+6605 : 1 : 000.000,6605,NAASRA and IRI disagree,Medium,NAASRA 59 vs about 82 from IRI 3.14,True
+6632 : 1 : 016.000,6632,NAASRA and IRI disagree,Medium,NAASRA 113 vs about 86 from IRI 3.31,True
+6632 : 1 : 025.000,6632,NAASRA and IRI disagree,Medium,NAASRA 116 vs about 88 from IRI 3.36,True
+6632 : 1 : 059.000,6632,NAASRA and IRI disagree,Medium,NAASRA 128 vs about 206 from IRI 7.82,True
+6704 : 1 : 015.000,6704,NAASRA and IRI disagree,Medium,NAASRA 106 vs about 53 from IRI 2.06,True
+6801 : 1 : 052.000,6801,NAASRA and IRI disagree,Medium,NAASRA 158 vs about 109 from IRI 4.16,True
+6801 : 1 : 053.000,6801,NAASRA and IRI disagree,Medium,NAASRA 126 vs about 96 from IRI 3.66,True
+6801 : 1 : 085.000,6801,NAASRA and IRI disagree,Medium,NAASRA 129 vs about 153 from IRI 5.82,True
+6801 : 1 : 175.000,6801,NAASRA and IRI disagree,Medium,NAASRA 162 vs about 225 from IRI 8.53,True
+7001 : 1 : 054.000,7001,NAASRA and IRI disagree,Medium,NAASRA 220 vs about 153 from IRI 5.82,True
+7003 : 1 : 140.000,7003,NAASRA and IRI disagree,Medium,NAASRA 154 vs about 88 from IRI 3.36,True
+7103 : 1 : 126.000,7103,NAASRA and IRI disagree,Medium,NAASRA 97 vs about 74 from IRI 2.83,True
+7103 : 1 : 209.000,7103,NAASRA and IRI disagree,Medium,NAASRA 66 vs about 144 from IRI 5.5,True
+716 : 1 : 000.000,716,NAASRA and IRI disagree,Medium,NAASRA 150 vs about 174 from IRI 6.61,True
+7165 : 1 : 014.000,7165,NAASRA and IRI disagree,Medium,NAASRA 101 vs about 122 from IRI 4.66,True
+717 : 1 : 015.000,717,NAASRA and IRI disagree,Medium,NAASRA 154 vs about 86 from IRI 3.31,True
+717 : 1 : 046.000,717,NAASRA and IRI disagree,Medium,NAASRA 113 vs about 245 from IRI 9.29,True
+717 : 1 : 049.000,717,NAASRA and IRI disagree,Medium,NAASRA 77 vs about 48 from IRI 1.87,True
+717 : 1 : 070.000,717,NAASRA and IRI disagree,Medium,NAASRA 73 vs about 44 from IRI 1.7,True
+717 : 1 : 091.000,717,NAASRA and IRI disagree,Medium,NAASRA 83 vs about 40 from IRI 1.57,True
+7708 : 1 : 109.000,7708,NAASRA and IRI disagree,Medium,NAASRA 98 vs about 130 from IRI 4.94,True
+80A : 1 : 156.000,80A,NAASRA and IRI disagree,Medium,NAASRA 105 vs about 68 from IRI 2.6,True
+80A : 1 : 159.000,80A,NAASRA and IRI disagree,Medium,NAASRA 74 vs about 40 from IRI 1.55,True
+80A : 1 : 184.000,80A,NAASRA and IRI disagree,Medium,NAASRA 104 vs about 80 from IRI 3.07,True
+80A : 1 : 209.000,80A,NAASRA and IRI disagree,Medium,NAASRA 182 vs about 132 from IRI 5.02,True
+82A : 1 : 120.000,82A,NAASRA and IRI disagree,Medium,NAASRA 110 vs about 132 from IRI 5.02,True
+832 : 1 : 016.000,832,NAASRA and IRI disagree,Medium,NAASRA 40 vs about 68 from IRI 2.61,True
+854 : 1 : 015.000,854,NAASRA and IRI disagree,Medium,NAASRA 86 vs about 123 from IRI 4.7,True
+8554 : 1 : 003.000,8554,NAASRA and IRI disagree,Medium,NAASRA 138 vs about 105 from IRI 4.03,True
+85A : 1 : 026.000,85A,NAASRA and IRI disagree,Medium,NAASRA 105 vs about 61 from IRI 2.35,True
+85A : 1 : 051.000,85A,NAASRA and IRI disagree,Medium,NAASRA 90 vs about 43 from IRI 1.69,True
+85A : 1 : 083.000,85A,NAASRA and IRI disagree,Medium,NAASRA 162 vs about 103 from IRI 3.94,True
+85A : 1 : 093.000,85A,NAASRA and IRI disagree,Medium,NAASRA 168 vs about 135 from IRI 5.13,True
+85A : 1 : 097.000,85A,NAASRA and IRI disagree,Medium,NAASRA 84 vs about 57 from IRI 2.2,True
+85B : 1 : 047.000,85B,NAASRA and IRI disagree,Medium,NAASRA 87 vs about 108 from IRI 4.14,True
+87A : 1 : 071.000,87A,NAASRA and IRI disagree,Medium,NAASRA 109 vs about 61 from IRI 2.35,True
+87A : 1 : 188.000,87A,NAASRA and IRI disagree,Medium,NAASRA 125 vs about 91 from IRI 3.49,True
+88B : 1 : 176.000,88B,NAASRA and IRI disagree,Medium,NAASRA 120 vs about 64 from IRI 2.46,True
+89B : 1 : 165.000,89B,NAASRA and IRI disagree,Medium,NAASRA 180 vs about 205 from IRI 7.8,True
+89B : 1 : 527.000,89B,NAASRA and IRI disagree,Medium,NAASRA 146 vs about 235 from IRI 8.92,True
+89B : 1 : 529.000,89B,NAASRA and IRI disagree,Medium,NAASRA 117 vs about 160 from IRI 6.08,True
+89B : 1 : 543.000,89B,NAASRA and IRI disagree,Medium,NAASRA 107 vs about 58 from IRI 2.23,True
+89B : 1 : 554.000,89B,NAASRA and IRI disagree,Medium,NAASRA 187 vs about 165 from IRI 6.27,True
+89B : 1 : 558.000,89B,NAASRA and IRI disagree,Medium,NAASRA 124 vs about 94 from IRI 3.61,True
+90C : 1 : 061.000,90C,NAASRA and IRI disagree,Medium,NAASRA 176 vs about 212 from IRI 8.04,True
+90C : 1 : 099.000,90C,NAASRA and IRI disagree,Medium,NAASRA 124 vs about 176 from IRI 6.68,True
+90C : 1 : 118.000,90C,NAASRA and IRI disagree,Medium,NAASRA 108 vs about 72 from IRI 2.77,True
+90C : 1 : 178.000,90C,NAASRA and IRI disagree,Medium,NAASRA 278 vs about 380 from IRI 14.41,True
+90C : 1 : 197.000,90C,NAASRA and IRI disagree,Medium,NAASRA 148 vs about 112 from IRI 4.26,True
+90C : 1 : 202.000,90C,NAASRA and IRI disagree,Medium,NAASRA 99 vs about 59 from IRI 2.27,True
+90C : 1 : 214.000,90C,NAASRA and IRI disagree,Medium,NAASRA 151 vs about 122 from IRI 4.65,True
+90D : 1 : 048.000,90D,NAASRA and IRI disagree,Medium,NAASRA 82 vs about 61 from IRI 2.36,True
+90D : 1 : 206.000,90D,NAASRA and IRI disagree,Medium,NAASRA 221 vs about 87 from IRI 3.32,True
+92B : 1 : 147.000,92B,NAASRA and IRI disagree,Medium,NAASRA 205 vs about 114 from IRI 4.34,True
+93B : 1 : 000.000,93B,NAASRA and IRI disagree,Medium,NAASRA 81 vs about 103 from IRI 3.94,True
+93C : 1 : 002.000,93C,NAASRA and IRI disagree,Medium,NAASRA 113 vs about 85 from IRI 3.26,True
+93C : 1 : 003.000,93C,NAASRA and IRI disagree,Medium,NAASRA 108 vs about 80 from IRI 3.08,True
+93C : 1 : 012.000,93C,NAASRA and IRI disagree,Medium,NAASRA 87 vs about 60 from IRI 2.31,True
+93C : 1 : 022.000,93C,NAASRA and IRI disagree,Medium,NAASRA 91 vs about 68 from IRI 2.61,True
+95A : 1 : 091.000,95A,NAASRA and IRI disagree,Medium,NAASRA 132 vs about 102 from IRI 3.9,True
+98D : 1 : 008.000,98D,NAASRA and IRI disagree,Medium,NAASRA 150 vs about 215 from IRI 8.18,True
+99B : 1 : 086.000,99B,NAASRA and IRI disagree,Medium,NAASRA 85 vs about 63 from IRI 2.43,True
+99D : 1 : 354.000,99D,NAASRA and IRI disagree,Medium,NAASRA 113 vs about 87 from IRI 3.33,True
+U18B : 1 : 002.000,U18B,NAASRA and IRI disagree,Medium,NAASRA 147 vs about 87 from IRI 3.33,True
+U18B : 3 : 001.000,U18B,NAASRA and IRI disagree,Medium,NAASRA 92 vs about 119 from IRI 4.55,True
+U20 : 1 : 007.000,U20,NAASRA and IRI disagree,Medium,NAASRA 146 vs about 116 from IRI 4.41,True
+U28B : 1 : 014.000,U28B,NAASRA and IRI disagree,Medium,NAASRA 97 vs about 70 from IRI 2.68,True
+U96 : 1 : 003.000,U96,NAASRA and IRI disagree,Medium,NAASRA 51 vs about 74 from IRI 2.83,True

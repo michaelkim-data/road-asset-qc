@@ -1,0 +1,102 @@
+segment_id,road_name,start_km,end_km,iri,naasra,class,aadt,survey_date
+2025 : 1 : 031.000,Lamington National Park Road,31,32.0,9.23,240,1 Very poor,1139.0,2024-02-27
+2025 : 1 : 032.000,Lamington National Park Road,32,33.0,8.58,226,1 Very poor,1139.0,2024-02-27
+2025 : 1 : 033.000,Lamington National Park Road,33,34.0,8.55,216,1 Very poor,1139.0,2024-02-27
+2025 : 1 : 035.000,Lamington National Park Road,35,35.75,7.24,198,1 Very poor,1139.0,2024-02-27
+2025 : 1 : 034.000,Lamington National Park Road,34,35.0,7.24,191,1 Very poor,1139.0,2024-02-27
+2025 : 1 : 020.000,Lamington National Park Road,20,21.0,7.63,187,1 Very poor,1139.0,2024-02-27
+2025 : 1 : 030.000,Lamington National Park Road,30,31.0,6.71,176,1 Very poor,1139.0,2024-02-27
+2025 : 1 : 013.000,Lamington National Park Road,13,14.0,6.3,166,1 Very poor,1139.0,2024-02-27
+2025 : 1 : 027.000,Lamington National Park Road,27,28.0,6.17,162,1 Very poor,1139.0,2024-02-27
+2025 : 1 : 018.000,Lamington National Park Road,18,19.0,6.06,159,1 Very poor,1139.0,2024-02-27
+2025 : 1 : 000.000,Lamington National Park Road,0,1.0,6.02,158,1 Very poor,1139.0,2024-02-27
+205 : 1 : 012.000,Tamborine Mountain Road,12,13.0,5.93,156,1 Very poor,4848.0,2024-03-16
+2025 : 1 : 012.000,Lamington National Park Road,12,13.0,5.91,155,1 Very poor,1139.0,2024-02-27
+2025 : 1 : 026.000,Lamington National Park Road,26,27.0,5.9,155,1 Very poor,1139.0,2024-02-27
+2025 : 1 : 019.000,Lamington National Park Road,19,20.0,5.85,154,1 Very poor,1139.0,2024-02-27
+2017 : 1 : 003.000,Hinze Dam Road,3,3.3,5.82,153,1 Very poor,422.0,2024-02-27
+2025 : 1 : 029.000,Lamington National Park Road,29,30.0,5.84,153,1 Very poor,1139.0,2024-02-27
+114 : 3 : 014.000,Hope Island Road,14,14.03,5.68,149,1 Very poor,15817.0,2024-01-27
+202 : 1 : 014.000,Beaudesert - Nerang Road,14,15.0,5.66,149,1 Very poor,9469.0,2024-02-26
+2025 : 1 : 024.000,Lamington National Park Road,24,25.0,5.68,149,1 Very poor,1139.0,2024-02-27
+2025 : 1 : 025.000,Lamington National Park Road,25,26.0,5.68,149,1 Very poor,1139.0,2024-02-27
+2025 : 1 : 011.000,Lamington National Park Road,11,12.0,5.54,145,1 Very poor,1139.0,2024-02-27
+2015 : 1 : 000.000,Springbrook Road,0,1.0,5.27,143,1 Very poor,1318.0,2024-02-27
+104 : 1 : 028.000,Gold Coast - Springbrook Road,28,29.0,5.38,141,1 Very poor,1337.0,2024-02-27
+201 : 1 : 036.000,Nerang - Murwillumbah Road,36,36.19,5.33,140,1 Very poor,997.0,2024-02-26
+2050 : 1 : 002.000,Tamborine - Nerang Road,2,3.0,5.34,140,1 Very poor,2009.0,2024-03-01
+104 : 1 : 018.000,Gold Coast - Springbrook Road,18,19.0,5.28,139,2 Poor,1337.0,2024-02-27
+2050 : 1 : 000.000,Tamborine - Nerang Road,0,1.0,5.2,137,2 Poor,2009.0,2024-03-01
+2025 : 1 : 023.000,Lamington National Park Road,23,24.0,5.13,135,2 Poor,1139.0,2024-02-27
+206 : 1 : 005.000,Tamborine - Oxenford Road,5,6.0,5.14,135,2 Poor,5446.0,2024-03-01
+2017 : 1 : 001.000,Hinze Dam Road,1,2.0,5.09,134,2 Poor,422.0,2024-02-27
+2020 : 1 : 010.000,Beechmont Road,10,11.0,5.12,134,2 Poor,1003.0,2024-02-27
+2020 : 1 : 006.000,Beechmont Road,6,7.0,5.08,133,2 Poor,1003.0,2024-02-27
+2050 : 1 : 003.000,Tamborine - Nerang Road,3,4.0,5.04,132,2 Poor,2009.0,2024-03-01
+202 : 1 : 010.000,Beaudesert - Nerang Road,10,11.0,5.0,131,2 Poor,9469.0,2024-02-26
+2020 : 1 : 004.000,Beechmont Road,4,5.0,5.0,131,2 Poor,1003.0,2024-02-27
+202 : 1 : 011.000,Beaudesert - Nerang Road,11,12.0,4.95,130,2 Poor,9469.0,2024-02-26
+2020 : 1 : 017.000,Beechmont Road,17,18.0,4.96,130,2 Poor,1003.0,2024-02-27
+2025 : 1 : 005.000,Lamington National Park Road,5,6.0,4.95,130,2 Poor,1139.0,2024-02-27
+2025 : 1 : 010.000,Lamington National Park Road,10,11.0,4.93,129,2 Poor,1139.0,2024-02-27
+205 : 1 : 020.000,Tamborine Mountain Road,20,21.0,4.9,129,2 Poor,4848.0,2024-03-16
+1003 : 1 : 014.000,Stapylton - Jacobs Well Road,14,15.0,4.89,128,2 Poor,2529.0,2024-01-27
+2017 : 1 : 002.000,Hinze Dam Road,2,3.0,4.88,128,2 Poor,422.0,2024-02-27
+2020 : 1 : 005.000,Beechmont Road,5,6.0,4.86,128,2 Poor,1003.0,2024-02-27
+2025 : 1 : 004.000,Lamington National Park Road,4,5.0,4.88,128,2 Poor,1139.0,2024-02-27
+2015 : 1 : 010.000,Springbrook Road,10,11.0,5.28,127,2 Poor,1318.0,2024-02-27
+2017 : 1 : 000.000,Hinze Dam Road,0,1.0,4.86,127,2 Poor,422.0,2024-02-27
+2025 : 1 : 028.000,Lamington National Park Road,28,29.0,4.83,127,2 Poor,1139.0,2024-02-27
+205 : 1 : 009.000,Tamborine Mountain Road,9,10.0,4.84,127,2 Poor,4848.0,2024-03-16
+205 : 1 : 019.000,Tamborine Mountain Road,19,20.0,4.42,127,2 Poor,4848.0,2024-03-16
+205 : 1 : 021.000,Tamborine Mountain Road,21,22.0,4.82,127,2 Poor,4848.0,2024-03-16
+205 : 1 : 013.000,Tamborine Mountain Road,13,14.0,4.79,126,2 Poor,4848.0,2024-03-16
+2025 : 1 : 022.000,Lamington National Park Road,22,23.0,4.77,125,2 Poor,1139.0,2024-02-27
+206 : 1 : 006.000,Tamborine - Oxenford Road,6,7.0,4.77,125,2 Poor,5446.0,2024-03-01
+104 : 1 : 005.000,Gold Coast - Springbrook Road,5,6.0,4.62,124,2 Poor,1337.0,2024-02-27
+104 : 1 : 022.000,Gold Coast - Springbrook Road,22,23.0,4.71,124,2 Poor,1337.0,2024-02-27
+2013 : 1 : 005.000,Tallebudgera Connection Road,5,5.41,4.71,124,2 Poor,5082.0,2024-03-01
+2020 : 1 : 003.000,Beechmont Road,3,4.0,4.73,124,2 Poor,1003.0,2024-02-27
+205 : 1 : 024.000,Tamborine Mountain Road,24,24.08,4.72,124,2 Poor,4848.0,2024-03-16
+202 : 1 : 013.000,Beaudesert - Nerang Road,13,14.0,4.68,123,2 Poor,9469.0,2024-02-26
+104 : 1 : 020.000,Gold Coast - Springbrook Road,20,21.0,4.58,122,2 Poor,1337.0,2024-02-27
+2041 : 1 : 002.000,Advancetown - Mudgeeraba Road,2,3.0,4.55,122,2 Poor,6756.0,2024-02-27
+205 : 1 : 022.000,Tamborine Mountain Road,22,23.0,4.63,122,2 Poor,4848.0,2024-03-16
+2050 : 1 : 001.000,Tamborine - Nerang Road,1,2.0,4.65,122,2 Poor,2009.0,2024-03-01
+2050 : 1 : 006.000,Tamborine - Nerang Road,6,7.0,4.65,122,2 Poor,2009.0,2024-03-01
+104 : 1 : 016.000,Gold Coast - Springbrook Road,16,17.0,4.49,121,2 Poor,1337.0,2024-02-27
+202 : 1 : 012.000,Beaudesert - Nerang Road,12,13.0,4.63,121,2 Poor,9469.0,2024-02-26
+2011 : 1 : 003.000,Currumbin Creek - Tomewin Road,3,4.0,4.42,120,2 Poor,1090.0,2024-03-01
+2025 : 1 : 003.000,Lamington National Park Road,3,4.0,4.58,120,2 Poor,1139.0,2024-02-27
+205 : 1 : 002.000,Tamborine Mountain Road,2,3.0,4.58,120,2 Poor,4848.0,2024-03-16
+201 : 1 : 034.000,Nerang - Murwillumbah Road,34,35.0,4.55,119,2 Poor,997.0,2024-02-26
+207 : 1 : 009.000,Waterford - Tamborine Road,9,10.0,4.33,119,2 Poor,15134.0,2024-02-05
+2021 : 1 : 008.000,Binna Burra Road,8,9.0,4.5,118,2 Poor,619.0,2024-02-27
+2003 : 1 : 004.000,Tallebudgera Creek Road,4,4.22,4.43,117,2 Poor,12241.0,2024-03-01
+2011 : 1 : 001.000,Currumbin Creek - Tomewin Road,1,2.0,4.47,117,2 Poor,1090.0,2024-03-01
+2025 : 1 : 021.000,Lamington National Park Road,21,22.0,4.45,117,2 Poor,1139.0,2024-02-27
+2041 : 1 : 012.000,Advancetown - Mudgeeraba Road,12,12.06,4.46,117,2 Poor,6756.0,2024-02-27
+205 : 1 : 007.000,Tamborine Mountain Road,7,8.0,4.45,117,2 Poor,4848.0,2024-03-16
+104 : 1 : 015.000,Gold Coast - Springbrook Road,15,16.0,4.55,115,2 Poor,1337.0,2024-02-27
+2015 : 3 : 000.000,Springbrook Road,0,1.0,4.46,115,2 Poor,1318.0,2024-02-27
+2020 : 1 : 007.000,Beechmont Road,7,8.0,4.4,115,2 Poor,1003.0,2024-02-27
+2025 : 1 : 014.000,Lamington National Park Road,14,15.0,4.39,115,2 Poor,1139.0,2024-02-27
+205 : 1 : 015.000,Tamborine Mountain Road,15,16.0,4.4,115,2 Poor,4848.0,2024-03-16
+205 : 1 : 016.000,Tamborine Mountain Road,16,17.0,4.41,115,2 Poor,4848.0,2024-03-16
+104 : 1 : 017.000,Gold Coast - Springbrook Road,17,18.0,4.38,114,2 Poor,1337.0,2024-02-27
+2015 : 1 : 005.000,Springbrook Road,5,6.0,4.25,114,2 Poor,1318.0,2024-02-27
+2025 : 1 : 015.000,Lamington National Park Road,15,16.0,4.35,114,2 Poor,1139.0,2024-02-27
+2025 : 1 : 016.000,Lamington National Park Road,16,17.0,4.47,114,2 Poor,1139.0,2024-02-27
+2011 : 1 : 002.000,Currumbin Creek - Tomewin Road,2,3.0,4.23,113,2 Poor,1090.0,2024-03-01
+2013 : 1 : 001.000,Tallebudgera Connection Road,1,2.0,4.26,113,2 Poor,5082.0,2024-03-01
+202 : 1 : 034.000,Beaudesert - Nerang Road,34,35.0,4.19,113,2 Poor,9469.0,2024-02-26
+205 : 1 : 005.000,Tamborine Mountain Road,5,6.0,4.31,113,2 Poor,4848.0,2024-03-16
+2015 : 1 : 006.000,Springbrook Road,6,7.0,4.09,112,2 Poor,1318.0,2024-02-27
+2020 : 1 : 009.000,Beechmont Road,9,10.0,4.27,112,2 Poor,1003.0,2024-02-27
+2020 : 1 : 018.000,Beechmont Road,18,18.425,4.29,112,2 Poor,1003.0,2024-02-27
+203 : 1 : 031.000,Beaudesert - Beenleigh Road,31,32.0,4.26,112,2 Poor,10402.0,2024-02-05
+2015 : 1 : 007.000,Springbrook Road,7,8.0,4.21,111,2 Poor,1318.0,2024-02-27
+2021 : 1 : 009.000,Binna Burra Road,9,10.0,4.22,111,2 Poor,619.0,2024-02-27
+203 : 1 : 017.000,Beaudesert - Beenleigh Road,17,18.0,4.12,111,2 Poor,10402.0,2024-02-05
+201 : 1 : 025.000,Nerang - Murwillumbah Road,25,26.0,4.19,110,2 Poor,997.0,2024-02-26
+2020 : 1 : 002.000,Beechmont Road,2,3.0,4.4,110,2 Poor,1003.0,2024-02-27

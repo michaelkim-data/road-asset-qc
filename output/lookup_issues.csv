@@ -1,0 +1,4 @@
+road_section_id,check,detail
+476,Section listed more than once in name lookup,476_1|MONTO - MOUNT PERRY ROAD (AADT 584.0); 476_1|MONTO - MOUNT PERRY ROAD (AADT 210.0)
+715,Section listed more than once in name lookup,715_1|ISISFORD - ILFRACOMBE ROAD (AADT 77.0); 715_1|ISISFORD - ILFRACOMBE ROAD (AADT 77.0)
+842,Section has no road name,Not in location data

@@ -1,0 +1,37 @@
+road_section_id,road_name,km_surveyed,avg_iri,pct_very_good,pct_good,pct_fair,pct_poor,pct_very_poor,pct_poor_or_worse,aadt
+12A,Pacific Highway (Pacific Motorway),122.5,1.65,40.4,56.3,3.3,0.0,0.0,0.0,72230.0
+202,Beaudesert - Nerang Road,48.3,3.12,2.1,37.3,48.2,10.4,2.1,12.4,9469.0
+11B,Gold Coast Highway (Broadbeach - Coolang,37.0,2.25,18.9,59.4,21.6,0.0,0.0,0.0,16550.0
+201,Nerang - Murwillumbah Road,36.2,3.02,0.0,33.2,60.8,5.5,0.5,6.1,997.0
+103,Southport - Burleigh Road,35.8,1.97,33.0,47.5,19.5,0.0,0.0,0.0,22900.0
+2025,Lamington National Park Road,35.8,5.41,0.0,2.8,16.8,30.8,49.7,80.4,1139.0
+203,Beaudesert - Beenleigh Road,35.5,3.06,0.0,32.4,62.0,5.6,0.0,5.6,10402.0
+104,Gold Coast - Springbrook Road,34.4,3.46,2.9,21.4,52.4,20.4,2.9,23.3,1337.0
+114,Hope Island Road,27.0,1.85,22.2,77.7,0.0,0.0,0.1,0.1,15817.0
+205,Tamborine Mountain Road,24.1,4.16,0.0,0.0,49.8,46.0,4.2,50.2,4848.0
+105,Nerang - Broadbeach Road,23.5,1.99,21.2,63.7,15.1,0.0,0.0,0.0,15667.0
+206,Tamborine - Oxenford Road,23.2,3.25,0.0,26.3,65.1,8.6,0.0,8.6,5446.0
+207,Waterford - Tamborine Road,23.0,2.58,21.8,26.1,47.7,4.4,0.0,4.4,15134.0
+11A,Gold Coast Highway (Helensvale - Southpo,22.3,1.94,9.0,91.0,0.0,0.0,0.0,0.0,18935.0
+116,Labrador - Carrara Road,19.2,2.34,0.0,83.5,16.5,0.0,0.0,0.0,15072.0
+2020,Beechmont Road,18.4,3.95,0.0,5.4,43.4,51.2,0.0,51.2,1003.0
+1003,Stapylton - Jacobs Well Road,18.3,2.75,0.0,67.2,27.4,5.5,0.0,5.5,2529.0
+106,Southport - Nerang Road,15.9,2.19,12.6,74.9,12.6,0.0,0.0,0.0,18375.0
+101,Smith Street Connection Road,14.8,1.97,36.5,50.0,13.5,0.0,0.0,0.0,22620.0
+2041,Advancetown - Mudgeeraba Road,12.1,3.01,0.0,33.2,58.0,8.8,0.0,8.8,6756.0
+2015,Springbrook Road,12.0,4.03,0.0,0.0,50.0,41.7,8.3,50.0,1318.0
+2050,Tamborine - Nerang Road,10.9,4.23,0.0,0.0,54.1,36.7,9.2,45.9,2009.0
+2021,Binna Burra Road,10.7,3.45,0.0,9.3,72.0,18.7,0.0,18.7,619.0
+102,Burleigh Connection Road,10.4,1.74,40.4,59.6,0.0,0.0,0.0,0.0,17329.0
+209,Mundoolun Connection Road,9.3,3.15,0.0,10.7,89.3,0.0,0.0,0.0,9180.0
+2011,Currumbin Creek - Tomewin Road,9.1,3.81,0.0,0.0,66.9,33.1,0.0,33.1,1090.0
+2001,Currumbin Creek Road,8.7,3.1,0.0,23.0,77.0,0.0,0.0,0.0,5398.0
+2029,Oxenford - Coomera Gorge Road,7.5,2.76,0.0,39.7,60.3,0.0,0.0,0.0,7533.0
+2013,Tallebudgera Connection Road,5.4,3.53,0.0,0.0,73.9,26.1,0.0,26.1,5082.0
+2071,Camp Cable Road,5.3,2.57,0.0,57.1,42.9,0.0,0.0,0.0,12673.0
+219,Coomera Link Road,5.3,2.79,0.0,38.1,61.9,0.0,0.0,0.0,13690.0
+118,Tugun - Currumbin Road,4.3,1.89,0.0,100.0,0.0,0.0,0.0,0.0,14705.0
+2003,Tallebudgera Creek Road,4.2,3.32,0.0,23.7,71.1,5.2,0.0,5.2,12241.0
+2017,Hinze Dam Road,3.3,5.02,0.0,0.0,0.0,90.9,9.1,100.0,422.0
+208,Beenleigh Connection Road,2.7,2.84,0.0,37.6,62.4,0.0,0.0,0.0,22889.0
+117,Nerang Connection Road,1.9,2.69,0.0,47.6,52.4,0.0,0.0,0.0,14297.0
